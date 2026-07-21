@@ -1,0 +1,16 @@
+# CMake and Visual Studio build folders
+.vs/
+out/
+build/
+*.user
+
+# Locust stress test
+locust/
+
+# Qt autogens
+*_autogen/
+ui_*.h
+
+# WSL
+*.Zone.Identifier
+.DS_Store
