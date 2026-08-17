@@ -9,7 +9,7 @@ A lightweight, high-performance C++ HTTP server built for Linux using **Qt 6 (Co
 * **For Linux, made with Qt:** Developed with **C++14** and **Qt 6**, designed specifically for POSIX/Linux environments.
 * **Static File Hosting:** Instantly serves uploaded web resources via direct URL access:
   ```text
-  http://<address>:<port>/<filename>.<ext> ```
+  http://<address>:<port>/<filename>.<ext>
 
 <p align="center">
   <img width="825" height="619" alt="image" src="https://github.com/user-attachments/assets/8b1ce54c-dc8b-49b4-9d76-38863edab4a0" />
